@@ -124,5 +124,77 @@ export const products = [
         description: 'Let music brighten up your mood anytime, anywhere with the boAt 235v2 Fast Charging Bluetooth Headset. This Bluetooth headset features a Call Vibration Alert, a Fast Charging Technology, and Easy Access Controls to listen to and manage your favorite music with ease.',
         discount: 'Minimum 50% Off', 
         tagline: 'Grab Now!' 
+    },
+    {
+        id: 'product8',
+        url: 'https://rukminim1.flixcart.com/image/312/312/xif0q/mobile/3/5/l/-original-imaghx9qmacmvdsq.jpeg?q=70',
+        detailUrl: 'https://rukminim1.flixcart.com/image/416/416/xif0q/mobile/3/5/l/-original-imaghx9qmacmvdsq.jpeg?q=70',
+        title: {
+            shortTitle: 'Mobiles',
+            longTitle: 'APPLE iPhone 14 (Blue, 128 GB)'
+        },
+        price: {
+            mrp: 79900,
+            cost: 65999,
+            discount: '17%'
+        },
+        quantity: 1,
+        description: '15.49 cm (6.1 inch) Super Retina XDR Display. 12MP + 12MP | 12MP Front Camera. A15 Bionic Chip, 6 Core Processor.',
+        discount: 'Top Deal',
+        tagline: 'Apple iPhone'
+    },
+    {
+        id: 'product9',
+        url: 'https://rukminim1.flixcart.com/image/312/312/kp5sya80/screen-guard/tempered-glass/o/v/n/apple-macbook-air-m1-13-3-inch-lightdesire-original-imag3gh5xftgbpg3.jpeg?q=70',
+        detailUrl: 'https://rukminim1.flixcart.com/image/416/416/kp5sya80/screen-guard/tempered-glass/o/v/n/apple-macbook-air-m1-13-3-inch-lightdesire-original-imag3gh5xftgbpg3.jpeg?q=70',
+        title: {
+            shortTitle: 'Laptops',
+            longTitle: 'APPLE MacBook Air M1 - (8 GB/256 GB Mac OS Big Sur) MGN63HN/A  (13.3 inch, Space Grey, 1.29 kg)'
+        },
+        price: {
+            mrp: 99900,
+            cost: 81990,
+            discount: '17%'
+        },
+        quantity: 1,
+        description: 'Apple M1 chip with 8-core CPU, 7-core GPU, and 16-core Neural Engine. 8GB unified memory. 256GB SSD storage. Retina display with True Tone. Magic Keyboard. Touch ID.',
+        discount: 'Extra 5% Off',
+        tagline: 'Apple MacBooks'
+    },
+    {
+        id: 'product10',
+        url: 'https://rukminim1.flixcart.com/image/312/312/xif0q/shoe/7/2/m/6-jqd14-6-asian-white-light-grey-original-imaggjzxcg4xqqb2.jpeg?q=70',
+        detailUrl: 'https://rukminim1.flixcart.com/image/416/416/xif0q/shoe/7/2/m/6-jqd14-6-asian-white-light-grey-original-imaggjzxcg4xqqb2.jpeg?q=70',
+        title: {
+            shortTitle: 'Footwear',
+            longTitle: 'ASIAN Men White Sports, Running, Walking Shoes'
+        },
+        price: {
+            mrp: 1499,
+            cost: 599,
+            discount: '60%'
+        },
+        quantity: 1,
+        description: 'High quality lightweight breathable upper. Memory foam insole for extra comfort. Anti-skid outsole for better traction.',
+        discount: 'Upto 60% Off',
+        tagline: 'Trending Shoes'
+    },
+    {
+        id: 'product11',
+        url: 'https://rukminim1.flixcart.com/image/312/312/xif0q/smartwatch/y/v/s/-original-imagxp8tyzwmbfb9.jpeg?q=70',
+        detailUrl: 'https://rukminim1.flixcart.com/image/416/416/xif0q/smartwatch/y/v/s/-original-imagxp8tyzwmbfb9.jpeg?q=70',
+        title: {
+            shortTitle: 'Smartwatches',
+            longTitle: 'Noise ColorFit Pro 4 Alpha AMOLED Display with Bluetooth Calling Smartwatch'
+        },
+        price: {
+            mrp: 7999,
+            cost: 2499,
+            discount: '68%'
+        },
+        quantity: 1,
+        description: '1.78" AMOLED display, BT calling, 100+ sports modes, up to 7 days battery, SpO2 & Heart rate monitoring.',
+        discount: 'Best Seller',
+        tagline: 'Noise Smartwatches'
     }
 ];
