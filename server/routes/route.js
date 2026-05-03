@@ -6,6 +6,10 @@ import { addPaymentGateway, paymentResponse } from '../controller/payment-contro
 
 const router = express.Router();
 
+router.get('/', (req, res) => {
+    res.status(200).send('Flipkart Clone Backend is running successfully!');
+});
+
 //login & signup
 router.post('/signup', userSignUp);
 router.post('/login', userLogIn);
